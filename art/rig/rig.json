@@ -1,0 +1,802 @@
+{
+ "theo": {
+  "heads": {
+   "neutral": {
+    "file": "theo_head_neutral.png",
+    "neck_base": [
+     443,
+     400
+    ],
+    "neck_width": 139
+   },
+   "up": {
+    "file": "theo_head_up.png",
+    "neck_base": [
+     443,
+     400
+    ],
+    "neck_width": 139
+   },
+   "down": {
+    "file": "theo_head_down.png",
+    "neck_base": [
+     443,
+     400
+    ],
+    "neck_width": 139
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "theo_body_1.png",
+    "collar": [
+     444,
+     410
+    ],
+    "collar_width": 195,
+    "tilt": 0.0,
+    "head_scale": 1.0
+   },
+   "2": {
+    "file": "theo_body_2.png",
+    "collar": [
+     435,
+     393
+    ],
+    "collar_width": 176,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "3": {
+    "file": "theo_body_3.png",
+    "collar": [
+     435,
+     396
+    ],
+    "collar_width": 176,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "4": {
+    "file": "theo_body_4.png",
+    "collar": [
+     437,
+     395
+    ],
+    "collar_width": 176,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "5": {
+    "file": "theo_body_5.png",
+    "collar": [
+     441,
+     398
+    ],
+    "collar_width": 182,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "6": {
+    "file": "theo_body_6.png",
+    "collar": [
+     443,
+     390
+    ],
+    "collar_width": 172,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "7": {
+    "file": "theo_body_7.png",
+    "collar": [
+     437,
+     394
+    ],
+    "collar_width": 176,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "8": {
+    "file": "theo_body_8.png",
+    "collar": [
+     438,
+     395
+    ],
+    "collar_width": 176,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   }
+  }
+ },
+ "nadia": {
+  "heads": {
+   "neutral": {
+    "file": "nadia_head_neutral.png",
+    "neck_base": [
+     404,
+     396
+    ],
+    "neck_width": 100
+   },
+   "up": {
+    "file": "nadia_head_up.png",
+    "neck_base": [
+     404,
+     396
+    ],
+    "neck_width": 100
+   },
+   "down": {
+    "file": "nadia_head_down.png",
+    "neck_base": [
+     404,
+     396
+    ],
+    "neck_width": 100
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "nadia_body_1.png",
+    "collar": [
+     398,
+     415
+    ],
+    "collar_width": 151,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "2": {
+    "file": "nadia_body_2.png",
+    "collar": [
+     396,
+     415
+    ],
+    "collar_width": 156,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "3": {
+    "file": "nadia_body_3.png",
+    "collar": [
+     401,
+     396
+    ],
+    "collar_width": 146,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "4": {
+    "file": "nadia_body_4.png",
+    "collar": [
+     398,
+     416
+    ],
+    "collar_width": 155,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "5": {
+    "file": "nadia_body_5.png",
+    "collar": [
+     396,
+     415
+    ],
+    "collar_width": 156,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "6": {
+    "file": "nadia_body_6.png",
+    "collar": [
+     400,
+     405
+    ],
+    "collar_width": 134,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "7": {
+    "file": "nadia_body_7.png",
+    "collar": [
+     398,
+     415
+    ],
+    "collar_width": 152,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   },
+   "8": {
+    "file": "nadia_body_8.png",
+    "collar": [
+     395,
+     415
+    ],
+    "collar_width": 156,
+    "tilt": 0.0,
+    "head_scale": 0.95
+   }
+  }
+ },
+ "harriet": {
+  "heads": {
+   "neutral": {
+    "file": "harriet_head_neutral.png",
+    "neck_base": [
+     404,
+     446
+    ],
+    "neck_width": 122
+   },
+   "up": {
+    "file": "harriet_head_up.png",
+    "neck_base": [
+     404,
+     446
+    ],
+    "neck_width": 122
+   },
+   "down": {
+    "file": "harriet_head_down.png",
+    "neck_base": [
+     404,
+     446
+    ],
+    "neck_width": 122
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "harriet_body_1.png",
+    "collar": [
+     394,
+     422
+    ],
+    "collar_width": 175,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "2": {
+    "file": "harriet_body_2.png",
+    "collar": [
+     402,
+     410
+    ],
+    "collar_width": 171,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "3": {
+    "file": "harriet_body_3.png",
+    "collar": [
+     396,
+     408
+    ],
+    "collar_width": 175,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "4": {
+    "file": "harriet_body_4.png",
+    "collar": [
+     396,
+     412
+    ],
+    "collar_width": 155,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "5": {
+    "file": "harriet_body_5.png",
+    "collar": [
+     398,
+     421
+    ],
+    "collar_width": 155,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "6": {
+    "file": "harriet_body_6.png",
+    "collar": [
+     395,
+     410
+    ],
+    "collar_width": 175,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "7": {
+    "file": "harriet_body_7.png",
+    "collar": [
+     397,
+     421
+    ],
+    "collar_width": 175,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "8": {
+    "file": "harriet_body_8.png",
+    "collar": [
+     396,
+     410
+    ],
+    "collar_width": 175,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   }
+  }
+ },
+ "hale": {
+  "heads": {
+   "neutral": {
+    "file": "hale_head_neutral.png",
+    "neck_base": [
+     421,
+     408
+    ],
+    "neck_width": 139
+   },
+   "up": {
+    "file": "hale_head_up.png",
+    "neck_base": [
+     421,
+     408
+    ],
+    "neck_width": 139
+   },
+   "down": {
+    "file": "hale_head_down.png",
+    "neck_base": [
+     421,
+     408
+    ],
+    "neck_width": 139
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "hale_body_1.png",
+    "collar": [
+     420,
+     415
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "2": {
+    "file": "hale_body_2.png",
+    "collar": [
+     420,
+     404
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "3": {
+    "file": "hale_body_3.png",
+    "collar": [
+     420,
+     415
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "4": {
+    "file": "hale_body_4.png",
+    "collar": [
+     420,
+     412
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "5": {
+    "file": "hale_body_5.png",
+    "collar": [
+     420,
+     414
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "6": {
+    "file": "hale_body_6.png",
+    "collar": [
+     420,
+     415
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "7": {
+    "file": "hale_body_7.png",
+    "collar": [
+     420,
+     415
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   },
+   "8": {
+    "file": "hale_body_8.png",
+    "collar": [
+     420,
+     415
+    ],
+    "collar_width": 162,
+    "tilt": 0.0,
+    "head_scale": 0.94
+   }
+  }
+ },
+ "tang_harriet": {
+  "heads": {
+   "neutral": {
+    "file": "tang_harriet_head_neutral.png",
+    "neck_base": [
+     404,
+     420
+    ],
+    "neck_width": 117
+   },
+   "up": {
+    "file": "tang_harriet_head_up.png",
+    "neck_base": [
+     404,
+     420
+    ],
+    "neck_width": 117
+   },
+   "down": {
+    "file": "tang_harriet_head_down.png",
+    "neck_base": [
+     404,
+     420
+    ],
+    "neck_width": 117
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "tang_harriet_body_1.png",
+    "collar": [
+     404,
+     416
+    ],
+    "collar_width": 204,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "2": {
+    "file": "tang_harriet_body_2.png",
+    "collar": [
+     406,
+     416
+    ],
+    "collar_width": 196,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "3": {
+    "file": "tang_harriet_body_3.png",
+    "collar": [
+     404,
+     416
+    ],
+    "collar_width": 204,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "4": {
+    "file": "tang_harriet_body_4.png",
+    "collar": [
+     404,
+     416
+    ],
+    "collar_width": 204,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "5": {
+    "file": "tang_harriet_body_5.png",
+    "collar": [
+     404,
+     416
+    ],
+    "collar_width": 204,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "6": {
+    "file": "tang_harriet_body_6.png",
+    "collar": [
+     404,
+     416
+    ],
+    "collar_width": 204,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   }
+  }
+ },
+ "tang_theo": {
+  "heads": {
+   "neutral": {
+    "file": "tang_theo_head_neutral.png",
+    "neck_base": [
+     443,
+     410
+    ],
+    "neck_width": 136
+   },
+   "up": {
+    "file": "tang_theo_head_up.png",
+    "neck_base": [
+     443,
+     410
+    ],
+    "neck_width": 136
+   },
+   "down": {
+    "file": "tang_theo_head_down.png",
+    "neck_base": [
+     443,
+     410
+    ],
+    "neck_width": 136
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "tang_theo_body_1.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "2": {
+    "file": "tang_theo_body_2.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "3": {
+    "file": "tang_theo_body_3.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "4": {
+    "file": "tang_theo_body_4.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "5": {
+    "file": "tang_theo_body_5.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "6": {
+    "file": "tang_theo_body_6.png",
+    "collar": [
+     443,
+     398
+    ],
+    "collar_width": 205,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   }
+  }
+ },
+ "tang_nadia": {
+  "heads": {
+   "neutral": {
+    "file": "tang_nadia_head_neutral.png",
+    "neck_base": [
+     404,
+     416
+    ],
+    "neck_width": 100
+   },
+   "up": {
+    "file": "tang_nadia_head_up.png",
+    "neck_base": [
+     404,
+     416
+    ],
+    "neck_width": 100
+   },
+   "down": {
+    "file": "tang_nadia_head_down.png",
+    "neck_base": [
+     404,
+     416
+    ],
+    "neck_width": 100
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "tang_nadia_body_1.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "2": {
+    "file": "tang_nadia_body_2.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "3": {
+    "file": "tang_nadia_body_3.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "4": {
+    "file": "tang_nadia_body_4.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "5": {
+    "file": "tang_nadia_body_5.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "6": {
+    "file": "tang_nadia_body_6.png",
+    "collar": [
+     404,
+     412
+    ],
+    "collar_width": 164,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   }
+  }
+ },
+ "tang_hale": {
+  "heads": {
+   "neutral": {
+    "file": "tang_hale_head_neutral.png",
+    "neck_base": [
+     421,
+     415
+    ],
+    "neck_width": 133
+   },
+   "up": {
+    "file": "tang_hale_head_up.png",
+    "neck_base": [
+     421,
+     415
+    ],
+    "neck_width": 133
+   },
+   "down": {
+    "file": "tang_hale_head_down.png",
+    "neck_base": [
+     421,
+     415
+    ],
+    "neck_width": 133
+   }
+  },
+  "bodies": {
+   "1": {
+    "file": "tang_hale_body_1.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "2": {
+    "file": "tang_hale_body_2.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "3": {
+    "file": "tang_hale_body_3.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "4": {
+    "file": "tang_hale_body_4.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "5": {
+    "file": "tang_hale_body_5.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   },
+   "6": {
+    "file": "tang_hale_body_6.png",
+    "collar": [
+     420,
+     408
+    ],
+    "collar_width": 190,
+    "tilt": 0.0,
+    "head_scale": 0.98
+   }
+  }
+ }
+}
